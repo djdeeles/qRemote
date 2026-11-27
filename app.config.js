@@ -30,7 +30,7 @@ module.exports = {
     ios: {
       supportsTablet: true,
       bundleIdentifier: isDevelopmentBuild ? 'com.taylorcox75.expogo' : 'com.qRemote.app',
-      appStoreUrl: 'https://apps.apple.com/us/app/qremote-for-qbittorrent/id6756276747',
+      appStoreUrl: 'https://apple.com',
       infoPlist: {
         // Must be false: RN's StatusBar API (expo-status-bar / FocusAwareStatusBar)
         // is a no-op when iOS uses view-controller-based status bar appearance,
@@ -91,6 +91,14 @@ module.exports = {
         ],
       },
     },
+    android: {
+      package: 'com.djdeeles.qremote',
+      adaptiveIcon: {
+        foregroundImage: './assets/icon.png',
+        backgroundColor: '#0A0A0A',
+      },
+      usesCleartextTraffic: true,
+    },
     web: {
       favicon: './assets/favicon.png',
     },
@@ -110,7 +118,7 @@ module.exports = {
       },
     },
     updates: {
-      url: 'https://u.expo.dev/e2539074-777d-46d3-ae9e-9e584f9e9bb0',
+      url: 'https://expo.dev',
     },
     runtimeVersion: {
       policy: 'appVersion',
