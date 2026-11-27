@@ -106,7 +106,7 @@ module.exports = {
     extra: {
       router: {},
       eas: {
-        projectId: 'e2539074-777d-46d3-ae9e-9e584f9e9bb0',
+        projectId: '59d4dafa-a1b4-49e3-ad4b-3e19013f3700',
       },
     },
     updates: {
@@ -115,6 +115,6 @@ module.exports = {
     runtimeVersion: {
       policy: 'appVersion',
     },
-    owner: 'taylorcox75',
+    owner: 'djdeeles',
   },
 };
